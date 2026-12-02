@@ -1,4 +1,5 @@
 <h1 align="center">Hi 👋 I'm Lakmana Thabrew</h1>
+<h3 align="center">InfoSecuity Engineer(Traniee) - TechCERT</h3>
 <h3 align="center">Computer Science Engineering Undergraduate @ University of Moratuwa</h3>
 
 <p align="center">
@@ -16,8 +17,9 @@
 
 ## 👨‍💻 About Me
 
+- 🏢 Works as a Trainee  Information Security Engineer at TechCERT in Sri Lanka as an 6 month internship
 - 🎓 Computer Science Engineering undergraduate at **University of Moratuwa**
-- 🔧 Currently focused on the **ExfilTrack, A forensically sound Windows USB exfiltration triage tool**
+- 🔧 Currently focused on **StampDetailsStudio**
 - 🧠 Strong interest in:
   - Algorithms & Problem Solving
   - Low-level systems & microarchitecture
@@ -26,12 +28,25 @@
 
 ## 🌱 Currently Learning
 
-- Advanced Data Structures & Algorithms
+- Vulnerability Assessment & Pentesting
 - Mobile App Architecture (Clean Architecture, MVVM)
 - Embedded Systems & Low-Level Optimization
 - AI-assisted development workflows
 
 ## 🛠️ Tech Stack
+
+### 🔐 Cyber Security
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=postman" />
+  <img src="https://cdn.iconscout.com/icon/free/png-256/free-burp-suite-icon-svg-download-png-14550969.png?f=webp" alt="Burp" width="48" height="48" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRJFalqr2k6VdGAcb29blalPP3t4sHypF39oyw2oXrRQ&s=10" alt="Nessus" width="48" height="48" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN4fD_cGUJg-mqAVYkRFyDY5glaqXAlJW7Oo8Hm5mvgA&s=10" alt="ZAP" width="48" height="48" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2NfGkhEe9DUx15wI-OwHbRAZJC5pF5XTy_Hyav2Au6CcjkiFOqG2LumQ&s=10" alt="Acunetix" width="48" height="48" />
+
+
+
+
+</p>
 
 ### 🧑‍💻 Languages
 <p align="center">
