@@ -37,7 +37,7 @@
 
 ### 🔐 Cyber Security
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=postman" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4fehe21MpgeWVcQsIqr6Y3IBLFTocfQ79wnKaCYSLQ&s=10" alt="Postman" width="48" height="48" />
   <img src="https://cdn.iconscout.com/icon/free/png-256/free-burp-suite-icon-svg-download-png-14550969.png?f=webp" alt="Burp" width="48" height="48" />
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRJFalqr2k6VdGAcb29blalPP3t4sHypF39oyw2oXrRQ&s=10" alt="Nessus" width="48" height="48" />
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN4fD_cGUJg-mqAVYkRFyDY5glaqXAlJW7Oo8Hm5mvgA&s=10" alt="ZAP" width="48" height="48" />
